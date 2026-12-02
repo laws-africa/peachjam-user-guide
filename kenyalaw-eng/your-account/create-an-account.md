@@ -21,4 +21,4 @@ Creating an account helps you keep track of your research and return to importan
 
 If you do not see an option to log in or create an account, account access may be managed differently for your site. Contact your site administrator or support team for access.
 
-[log-in]: https://new.kenyalaw.org/accounts/login/
+[log-in]: https://kenyalaw.org/accounts/login/

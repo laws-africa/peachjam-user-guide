@@ -24,4 +24,4 @@ If you cannot log in, resetting your password helps you regain access without cr
 
 Check your spam or junk folder, then try again. If you still do not receive the email, contact your site administrator or support team.
 
-[log-in]: https://new.kenyalaw.org/accounts/login/
+[log-in]: https://kenyalaw.org/accounts/login/

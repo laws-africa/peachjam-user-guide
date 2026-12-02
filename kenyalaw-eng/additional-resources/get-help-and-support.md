@@ -8,7 +8,7 @@ If you are blocked or unsure what to do next, you can contact the Kenya Law supp
 
 ## Contact support
 
-1. Open your browser and go to https://new.kenyalaw.org/about/
+1. Open your browser and go to https://kenyalaw.org/about/
 2. Use the contact details on that page to reach the support team.
 
 ## Before you contact support

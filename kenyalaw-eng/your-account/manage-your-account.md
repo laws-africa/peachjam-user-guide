@@ -22,4 +22,4 @@ Your account area helps you keep your profile details up to date and manage your
 
 
 
-[my-account]: https://new.kenyalaw.org/accounts/profile/
+[my-account]: https://kenyalaw.org/accounts/profile/

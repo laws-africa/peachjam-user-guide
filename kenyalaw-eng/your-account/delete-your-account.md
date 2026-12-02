@@ -25,4 +25,4 @@ If you no longer want to use Kenya Law, you can delete your account from the **M
 6. Check the box to confirm that you understand the process cannot be reversed.
 7. Complete the deletion process.
 
-[my-account]: https://new.kenyalaw.org/accounts/profile/
+[my-account]: https://kenyalaw.org/accounts/profile/
