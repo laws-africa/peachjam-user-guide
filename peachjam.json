@@ -12,6 +12,7 @@
   }, {
     "APPNAME": "Kenya Law",
     "APPURL": "https://kenyalaw.org",
+    "AUTHOTP": true,
     "languages": ["eng"]
   }, {
     "APPNAME": "NamibLII",
